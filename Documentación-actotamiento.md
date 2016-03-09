@@ -2,7 +2,7 @@
 
 **Kevin Martínez 1552809**
 
-**Datos que se utilizaran**
+**Datos que se utilizarán**
 
 Se realizaron 7 archivos de audio o sonido los cuales deben ser procesados, esto es, acotamiento de la señal: durante las grabaciones de audio se produjeron ruidos y espacios no sonoros o silencios, los cuales deben ser eliminados, a esto se le denomina acotamiento, por lo general estas se encuentran al principio y al final de los archivos de audio.
 
