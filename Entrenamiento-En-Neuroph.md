@@ -39,3 +39,11 @@ Las capas ocultas fueron de 10, para que el resultado de las salidas no sean tan
 
 Imagen 1. Estructura de la red neuronal.
 ![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/EstructuraRN.PNG)
+
+Entrenamiento: para el entrenamiento se utilizó un Error máximo de 0.01 y una constante de aprendizaje de 0.2. Dando un buen resultado de entrenamiento:
+
+Imagen 2. Resultado del entrenamiento.
+
+![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/ResultadosEntrenamiento.PNG)
+
+
