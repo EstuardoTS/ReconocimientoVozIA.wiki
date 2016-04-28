@@ -52,4 +52,13 @@ La gráfica del entrenamiento se comportó de la siguiente manera:
 
 ![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/Grafica.PNG)
 
+Pesos de las neuronas en
+Capa 2:
 
+![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/PesosCapa2.PNG)
+![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/PesosCapa2(2).PNG)
+
+Pesos de las neuronas en
+Capa 3:
+
+![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/PesosCapa3.PNG)
