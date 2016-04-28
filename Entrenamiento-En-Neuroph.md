@@ -46,4 +46,10 @@ Imagen 2. Resultado del entrenamiento.
 
 ![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/ResultadosEntrenamiento.PNG)
 
+En la imagen 2 se puede observar que las salidas están en un rango aceptable, arriba de 0.8, tomando en cuenta que solo se entrenó una sola voz diciendo varias palabras “comandos”, para poder abrir un programa.
+
+La gráfica del entrenamiento se comportó de la siguiente manera:
+
+![](https://github.com/EstuardoTS/ReconocimientoVozIA/blob/master/Entrenamiento_Neuroph/Grafica.PNG)
+
 
