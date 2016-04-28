@@ -1,1 +1,1 @@
-Welcome to the ReconocimientoVozIA wiki!
+Bienvenido a la Wiki del proyecto ReconocimientoVozIA
