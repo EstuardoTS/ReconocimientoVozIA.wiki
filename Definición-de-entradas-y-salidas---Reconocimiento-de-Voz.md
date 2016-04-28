@@ -5,8 +5,8 @@
  
  
 
-### Facultad de Ingeniería
-### Ingeniería en Informática y Sistemas
+## Facultad de Ingeniería
+## Ingeniería en Informática y Sistemas
 
 ### Inteligencia Artificial
 ### Ing. Dhaby Xiloj
@@ -16,6 +16,7 @@
 ### Mariano Estuardo Teleguario Sincal 1554809
 
  
+
 **Datos que se usarán para el entrenamiento del proyecto Reconocimiento de voz**
 
 El proyecto consiste en un agente inteligente, el agente será un software capaz de detectar y reconocer la voz de una persona.
